@@ -1,0 +1,297 @@
+{
+  "version": 1,
+  "createdAt": "2026-05-04T12:36:27.744Z",
+  "settings": {
+    "maintenance": {
+      "enabled": true,
+      "reason": "development",
+      "message": "???? ??????. ??????? ????????.",
+      "updatedAt": "2026-05-04T12:52:22.983Z",
+      "updatedBy": "admin"
+    }
+  },
+  "admins": [
+    {
+      "id": "43b3fb64-db46-4d00-9e90-ef9be86dddcb",
+      "username": "admin",
+      "passwordSalt": "c35a0e43992b6a93d48cb97ad08edb5b",
+      "passwordHash": "4b297a62a81cd74a480d83ddc16eb91e4341df0d111fd6f6c870b7b4445fe616a6df85f97c152c988173e3b544381dea1ddb850affe5bdcb8873d926dd7f0121",
+      "createdAt": "2026-05-04T12:36:27.745Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "32cb80ee-b6f6-49c1-9286-97ef8a4f334c",
+      "player": "FDFDSFFDS",
+      "email": "2312312@gmail.com",
+      "productId": "god",
+      "productName": "God",
+      "amount": 599,
+      "currency": "RUB",
+      "status": "paid",
+      "provider": "mock",
+      "providerPaymentId": "mock_32cb80ee-b6f6-49c1-9286-97ef8a4f334c",
+      "paymentUrl": "/mock-pay.html?order=32cb80ee-b6f6-49c1-9286-97ef8a4f334c&token=a0db445cc68ab51031cf442d27dcbe588c753fe6d5b4ad4e",
+      "paymentToken": "a0db445cc68ab51031cf442d27dcbe588c753fe6d5b4ad4e",
+      "deliveryStatus": "queued",
+      "deliveryCommand": "lp user FDFDSFFDS parent add god",
+      "deliveryResponse": null,
+      "deliveryError": "RCON выключен. Включите RCON и нажмите повтор выдачи в админке.",
+      "ip": "::1",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Codex/26.429.30905 Chrome/146.0.7680.179 Electron/41.2.0 Safari/537.36",
+      "createdAt": "2026-05-04T12:42:30.295Z",
+      "updatedAt": "2026-05-04T12:42:32.529Z",
+      "paymentRaw": null,
+      "paidAt": "2026-05-04T12:42:32.526Z"
+    }
+  ],
+  "audit": [
+    {
+      "id": "e98244b9-d14b-42fe-9e69-c629463e543b",
+      "at": "2026-05-05T13:14:19.056Z",
+      "actor": "admin",
+      "action": "admin_alert_test",
+      "details": {
+        "sent": false,
+        "reason": "alerts_disabled"
+      }
+    },
+    {
+      "id": "370a3944-f202-4583-84bb-56127526af71",
+      "at": "2026-05-05T13:14:19.053Z",
+      "actor": "admin",
+      "action": "admin_login",
+      "details": {
+        "ip": "::1"
+      }
+    },
+    {
+      "id": "8133fdae-ea1e-4691-86b2-6c48bf2ccae5",
+      "at": "2026-05-04T12:52:22.983Z",
+      "actor": "admin",
+      "action": "maintenance_updated",
+      "details": {
+        "enabled": true,
+        "reason": "development",
+        "message": "???? ??????. ??????? ????????.",
+        "updatedAt": "2026-05-04T12:52:22.983Z",
+        "updatedBy": "admin"
+      }
+    },
+    {
+      "id": "2f01c58c-718b-4c21-b98c-56741beb36b0",
+      "at": "2026-05-04T12:52:12.569Z",
+      "actor": "admin",
+      "action": "maintenance_updated",
+      "details": {
+        "enabled": true,
+        "reason": "development",
+        "message": "???? ??????. ??????? ????????.",
+        "updatedAt": "2026-05-04T12:52:12.569Z",
+        "updatedBy": "admin"
+      }
+    },
+    {
+      "id": "56da4d4c-1455-4f10-8fe3-661e06b856a6",
+      "at": "2026-05-04T12:52:12.248Z",
+      "actor": "admin",
+      "action": "maintenance_updated",
+      "details": {
+        "enabled": true,
+        "reason": "development",
+        "message": "???? ??????. ??????? ????????.",
+        "updatedAt": "2026-05-04T12:52:12.248Z",
+        "updatedBy": "admin"
+      }
+    },
+    {
+      "id": "c586e2d4-c92d-41c3-8d31-bbf0dd33b802",
+      "at": "2026-05-04T12:51:57.189Z",
+      "actor": "admin",
+      "action": "maintenance_updated",
+      "details": {
+        "enabled": true,
+        "reason": "development",
+        "message": "???? ??????. ??????? ????????.",
+        "updatedAt": "2026-05-04T12:51:57.189Z",
+        "updatedBy": "admin"
+      }
+    },
+    {
+      "id": "5721ae4a-bc68-49d7-ab33-ccf270929ba4",
+      "at": "2026-05-04T12:51:56.526Z",
+      "actor": "admin",
+      "action": "maintenance_updated",
+      "details": {
+        "enabled": true,
+        "reason": "development",
+        "message": "???? ??????. ??????? ????????.",
+        "updatedAt": "2026-05-04T12:51:56.526Z",
+        "updatedBy": "admin"
+      }
+    },
+    {
+      "id": "2de16618-7ea1-406c-99e5-746b95abf453",
+      "at": "2026-05-04T12:51:51.128Z",
+      "actor": "admin",
+      "action": "admin_login",
+      "details": {
+        "ip": "::1"
+      }
+    },
+    {
+      "id": "45193c8a-4ea9-4c41-834e-38d1e2371205",
+      "at": "2026-05-04T12:48:54.924Z",
+      "actor": "admin",
+      "action": "user_deleted",
+      "details": {
+        "userId": "2ab5ea24-8ef0-4804-910c-58d8ef5426d7",
+        "player": "TmpCheck99",
+        "productId": "god"
+      }
+    },
+    {
+      "id": "40497f38-ba2a-442a-97fc-251cf43998b1",
+      "at": "2026-05-04T12:48:54.917Z",
+      "actor": "admin",
+      "action": "user_created",
+      "details": {
+        "userId": "2ab5ea24-8ef0-4804-910c-58d8ef5426d7",
+        "player": "TmpCheck99",
+        "productId": "god"
+      }
+    },
+    {
+      "id": "93d1f3e3-b6ed-4544-b5cc-a8a36bb60da7",
+      "at": "2026-05-04T12:48:54.913Z",
+      "actor": "admin",
+      "action": "maintenance_updated",
+      "details": {
+        "enabled": false,
+        "reason": "development",
+        "message": "???? ??????. ??????? ????????.",
+        "updatedAt": "2026-05-04T12:48:54.913Z",
+        "updatedBy": "admin"
+      }
+    },
+    {
+      "id": "31211162-5d44-4317-b96e-df704b23a740",
+      "at": "2026-05-04T12:48:54.910Z",
+      "actor": "admin",
+      "action": "admin_login",
+      "details": {
+        "ip": "::1"
+      }
+    },
+    {
+      "id": "b40e404e-907d-47f9-bb53-b2da7c877100",
+      "at": "2026-05-04T12:42:32.530Z",
+      "actor": "mock_payment",
+      "action": "delivery_queued",
+      "details": {
+        "orderId": "32cb80ee-b6f6-49c1-9286-97ef8a4f334c",
+        "patch": {
+          "deliveryStatus": "queued",
+          "deliveryCommand": "lp user FDFDSFFDS parent add god",
+          "deliveryError": "RCON выключен. Включите RCON и нажмите повтор выдачи в админке."
+        }
+      }
+    },
+    {
+      "id": "16de462b-3b3b-47cd-968b-309f8839bdc8",
+      "at": "2026-05-04T12:42:32.528Z",
+      "actor": "mock_payment",
+      "action": "payment_succeeded",
+      "details": {
+        "orderId": "32cb80ee-b6f6-49c1-9286-97ef8a4f334c",
+        "patch": {
+          "status": "paid",
+          "paidAt": "2026-05-04T12:42:32.526Z",
+          "providerPaymentId": "mock_32cb80ee-b6f6-49c1-9286-97ef8a4f334c"
+        }
+      }
+    },
+    {
+      "id": "ecaae52d-70b1-4f6d-8b7f-a80ce7c6bb8b",
+      "at": "2026-05-04T12:42:30.300Z",
+      "actor": "system",
+      "action": "payment_created",
+      "details": {
+        "orderId": "32cb80ee-b6f6-49c1-9286-97ef8a4f334c",
+        "patch": {
+          "provider": "mock",
+          "providerPaymentId": "mock_32cb80ee-b6f6-49c1-9286-97ef8a4f334c",
+          "paymentToken": "[redacted]",
+          "paymentUrl": "/mock-pay.html?order=32cb80ee-b6f6-49c1-9286-97ef8a4f334c&token=a0db445cc68ab51031cf442d27dcbe588c753fe6d5b4ad4e",
+          "paymentRaw": null
+        }
+      }
+    },
+    {
+      "id": "a5790860-a4fc-4ccd-a21a-776662fec8ce",
+      "at": "2026-05-04T12:42:30.297Z",
+      "actor": "public",
+      "action": "order_created",
+      "details": {
+        "orderId": "32cb80ee-b6f6-49c1-9286-97ef8a4f334c",
+        "player": "FDFDSFFDS",
+        "productId": "god",
+        "amount": 599
+      }
+    },
+    {
+      "id": "d5b9a83b-bc34-42d3-b506-5b3971c7993e",
+      "at": "2026-05-04T12:38:45.502Z",
+      "actor": "admin",
+      "action": "maintenance_updated",
+      "details": {
+        "enabled": false,
+        "reason": "development",
+        "message": "Сайт скоро вернется. Команда уже работает над обновлением.",
+        "updatedAt": "2026-05-04T12:38:45.502Z",
+        "updatedBy": "admin"
+      }
+    },
+    {
+      "id": "98ea80f9-7a55-4ac7-b852-c95923d4949e",
+      "at": "2026-05-04T12:38:44.287Z",
+      "actor": "admin",
+      "action": "maintenance_updated",
+      "details": {
+        "enabled": false,
+        "reason": "development",
+        "message": "Сайт скоро вернется. Команда уже работает над обновлением.",
+        "updatedAt": "2026-05-04T12:38:44.287Z",
+        "updatedBy": "admin"
+      }
+    },
+    {
+      "id": "60db0227-f031-4cf0-a4a8-94527394969e",
+      "at": "2026-05-04T12:38:35.348Z",
+      "actor": "admin",
+      "action": "admin_login",
+      "details": {
+        "ip": "::1"
+      }
+    },
+    {
+      "id": "3a3b8417-f680-454a-a3e2-683b8d37be92",
+      "at": "2026-05-04T12:36:47.249Z",
+      "actor": "admin",
+      "action": "admin_login",
+      "details": {
+        "ip": "::1"
+      }
+    },
+    {
+      "id": "137693a8-ca06-4a21-8579-d330fe6c6a6d",
+      "at": "2026-05-04T12:36:27.745Z",
+      "actor": "system",
+      "action": "store_created",
+      "details": {
+        "adminUsername": "admin"
+      }
+    }
+  ],
+  "users": []
+}

@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Voxel fantasy server landscape">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#152133"/>
+      <stop offset=".5" stop-color="#26394b"/>
+      <stop offset="1" stop-color="#0e1512"/>
+    </linearGradient>
+    <linearGradient id="portal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#73dcff"/>
+      <stop offset=".5" stop-color="#ff7aa8"/>
+      <stop offset="1" stop-color="#ffd166"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="18" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="1 0 0 0 0.45 0 1 0 0 0.95 0 0 1 0 1 0 0 0 .9 0"/>
+      <feBlend in="SourceGraphic"/>
+    </filter>
+    <pattern id="stars" width="80" height="80" patternUnits="userSpaceOnUse">
+      <rect width="2" height="2" x="12" y="18" fill="#fff3b8" opacity=".7"/>
+      <rect width="3" height="3" x="54" y="40" fill="#9ee7ff" opacity=".45"/>
+      <rect width="2" height="2" x="35" y="68" fill="#ffffff" opacity=".5"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <rect width="1600" height="520" fill="url(#stars)" opacity=".65"/>
+
+  <g opacity=".28">
+    <rect x="80" y="220" width="180" height="180" fill="#263e56"/>
+    <rect x="260" y="260" width="180" height="140" fill="#1e3246"/>
+    <rect x="1180" y="210" width="240" height="190" fill="#263e56"/>
+    <rect x="1040" y="280" width="160" height="120" fill="#1e3246"/>
+  </g>
+
+  <g transform="translate(0 456)">
+    <rect x="0" y="270" width="1600" height="174" fill="#101812"/>
+    <rect x="0" y="218" width="1600" height="72" fill="#1f4e32"/>
+    <rect x="0" y="250" width="1600" height="54" fill="#173820"/>
+    <g>
+      <rect x="40" y="162" width="96" height="96" fill="#2c6b37"/>
+      <rect x="136" y="162" width="96" height="96" fill="#305f3c"/>
+      <rect x="232" y="162" width="96" height="96" fill="#245032"/>
+      <rect x="328" y="162" width="96" height="96" fill="#2f7040"/>
+      <rect x="424" y="162" width="96" height="96" fill="#315436"/>
+      <rect x="520" y="162" width="96" height="96" fill="#27653d"/>
+      <rect x="616" y="162" width="96" height="96" fill="#244d32"/>
+      <rect x="712" y="162" width="96" height="96" fill="#306e42"/>
+      <rect x="808" y="162" width="96" height="96" fill="#2f5a38"/>
+      <rect x="904" y="162" width="96" height="96" fill="#27613a"/>
+      <rect x="1000" y="162" width="96" height="96" fill="#234b30"/>
+      <rect x="1096" y="162" width="96" height="96" fill="#326f40"/>
+      <rect x="1192" y="162" width="96" height="96" fill="#2a5d36"/>
+      <rect x="1288" y="162" width="96" height="96" fill="#276940"/>
+      <rect x="1384" y="162" width="96" height="96" fill="#244c30"/>
+      <rect x="1480" y="162" width="96" height="96" fill="#2d6a3d"/>
+    </g>
+    <g opacity=".86">
+      <rect x="108" y="258" width="96" height="96" fill="#6b4a2c"/>
+      <rect x="204" y="258" width="96" height="96" fill="#5b3b23"/>
+      <rect x="300" y="258" width="96" height="96" fill="#744f2f"/>
+      <rect x="396" y="258" width="96" height="96" fill="#573920"/>
+      <rect x="492" y="258" width="96" height="96" fill="#6f4a2b"/>
+      <rect x="588" y="258" width="96" height="96" fill="#56371f"/>
+      <rect x="684" y="258" width="96" height="96" fill="#704b2d"/>
+      <rect x="780" y="258" width="96" height="96" fill="#573920"/>
+      <rect x="876" y="258" width="96" height="96" fill="#744f2f"/>
+      <rect x="972" y="258" width="96" height="96" fill="#56371f"/>
+      <rect x="1068" y="258" width="96" height="96" fill="#6b4a2c"/>
+      <rect x="1164" y="258" width="96" height="96" fill="#573920"/>
+      <rect x="1260" y="258" width="96" height="96" fill="#704b2d"/>
+      <rect x="1356" y="258" width="96" height="96" fill="#5b3b23"/>
+    </g>
+  </g>
+
+  <g filter="url(#glow)">
+    <rect x="690" y="190" width="220" height="380" rx="24" fill="#0c1118"/>
+    <rect x="718" y="218" width="164" height="324" rx="14" fill="url(#portal)"/>
+    <rect x="748" y="250" width="104" height="260" rx="10" fill="#111927" opacity=".45"/>
+    <rect x="718" y="218" width="164" height="24" fill="#ffffff" opacity=".25"/>
+    <rect x="718" y="518" width="164" height="24" fill="#000000" opacity=".25"/>
+  </g>
+
+  <g>
+    <rect x="566" y="568" width="468" height="52" fill="#111927"/>
+    <rect x="614" y="620" width="372" height="52" fill="#1f2b38"/>
+    <rect x="662" y="672" width="276" height="52" fill="#2c3543"/>
+    <rect x="758" y="724" width="84" height="52" fill="#ffd166"/>
+  </g>
+
+  <g opacity=".9">
+    <rect x="330" y="390" width="64" height="64" fill="#ffd166"/>
+    <rect x="346" y="406" width="32" height="32" fill="#fff1a6"/>
+    <rect x="1210" y="330" width="52" height="52" fill="#73dcff"/>
+    <rect x="1223" y="343" width="26" height="26" fill="#d8f7ff"/>
+    <rect x="1030" y="220" width="42" height="42" fill="#ff7aa8"/>
+    <rect x="1040" y="230" width="22" height="22" fill="#ffd3e0"/>
+  </g>
+</svg>

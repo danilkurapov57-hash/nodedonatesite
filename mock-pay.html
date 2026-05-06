@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Тестовая оплата - MineRise</title>
+    <link rel="stylesheet" href="/style.css">
+    <script src="/mock-pay.js" defer></script>
+  </head>
+  <body data-page="pay">
+    <div class="ambient"></div>
+    <header class="topbar">
+      <a class="brand" href="/">
+        <span class="brand-mark">MR</span>
+        <span>MineRise</span>
+      </a>
+    </header>
+    <main class="center-shell">
+      <section class="result-panel pay-panel">
+        <p class="eyebrow">Mock checkout</p>
+        <h1>Тестовая оплата</h1>
+        <div class="order-status" id="paymentDetails"></div>
+        <button class="btn primary wide" id="confirmPayment" type="button">Оплатить в тестовом режиме</button>
+        <p class="form-message" id="payMessage" role="status"></p>
+      </section>
+    </main>
+  </body>
+</html>

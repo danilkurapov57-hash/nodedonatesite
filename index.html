@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MineRise Donate</title>
+    <link rel="stylesheet" href="/style.css">
+    <script src="/app.js" defer></script>
+  </head>
+  <body data-page="shop">
+    <div class="ambient"></div>
+    <header class="topbar">
+      <a class="brand" href="/">
+        <span class="brand-mark">MR</span>
+        <span>MineRise</span>
+      </a>
+      <nav class="nav">
+        <a href="#donate">Донат</a>
+        <a href="/admin">Админ</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-media" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Minecraft сервер</p>
+          <h1 id="hero-title">MineRise</h1>
+          <p class="hero-copy">
+            Выбери ранг, введи ник и получи привилегию автоматически после успешной оплаты.
+          </p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#donate">Выбрать донат</a>
+            <a class="btn ghost" href="/thanks.html">Проверить заказ</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="status-band" id="maintenanceBanner" hidden>
+        <div>
+          <strong id="maintenanceTitle">Технические работы</strong>
+          <span id="maintenanceMessage">Сайт временно закрыт.</span>
+        </div>
+      </section>
+
+      <section class="shop-layout" id="donate">
+        <div class="section-head">
+          <p class="eyebrow">Ранги</p>
+          <h2>Донат-пакеты</h2>
+        </div>
+
+        <div class="products" id="products"></div>
+
+        <form class="checkout-panel" id="checkoutForm" autocomplete="on">
+          <div class="checkout-head">
+            <div>
+              <p class="eyebrow">Оплата</p>
+              <h2 id="selectedName">Выберите ранг</h2>
+            </div>
+            <strong class="price-pill" id="selectedPrice">0 ₽</strong>
+          </div>
+
+          <label class="field">
+            <span>Ник в Minecraft</span>
+            <input id="player" name="player" maxlength="16" pattern="[A-Za-z0-9_]{3,16}" placeholder="Steve_01" required>
+          </label>
+
+          <label class="field">
+            <span>Email для чека</span>
+            <input id="email" name="email" type="email" maxlength="120" placeholder="mail@example.com">
+          </label>
+
+          <label class="checkline">
+            <input id="agreement" name="agreement" type="checkbox" required>
+            <span>Я подтверждаю покупку цифровой услуги для указанного ника.</span>
+          </label>
+
+          <button class="btn primary wide" id="payButton" type="submit">Перейти к оплате</button>
+          <p class="form-message" id="formMessage" role="status"></p>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>

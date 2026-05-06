@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Админ-панель - MineRise</title>
+    <link rel="stylesheet" href="/style.css">
+    <script src="/admin.js" defer></script>
+  </head>
+  <body data-page="admin">
+    <header class="admin-topbar">
+      <a class="brand" href="/">
+        <span class="brand-mark">MR</span>
+        <span>MineRise Control</span>
+      </a>
+      <button class="btn ghost compact" id="logoutButton" type="button" hidden>Выйти</button>
+    </header>
+
+    <main class="admin-shell">
+      <section class="login-panel" id="loginPanel">
+        <p class="eyebrow">Доступ</p>
+        <h1>Панель управления</h1>
+        <form id="loginForm" class="admin-form">
+          <label class="field">
+            <span>Логин</span>
+            <input id="adminUsername" autocomplete="username" required>
+          </label>
+          <label class="field">
+            <span>Пароль</span>
+            <input id="adminPassword" type="password" autocomplete="current-password" required>
+          </label>
+          <button class="btn primary wide" type="submit">Войти</button>
+          <p class="form-message" id="loginMessage" role="status"></p>
+        </form>
+      </section>
+
+      <section class="dashboard" id="dashboard" hidden>
+        <div class="dashboard-hero">
+          <div>
+            <p class="eyebrow">Администрирование</p>
+            <h1>Сервер, продажи и игроки</h1>
+          </div>
+          <button class="btn primary compact" id="refreshButton" type="button">Обновить</button>
+        </div>
+
+        <section class="stat-grid" id="stats"></section>
+
+        <section class="admin-grid">
+          <form class="admin-card control-card" id="maintenanceForm">
+            <div class="card-title">
+              <div>
+                <p class="eyebrow">Сайт</p>
+                <h2>Режим техработ</h2>
+              </div>
+              <label class="switch" title="Включить или выключить прием покупок">
+                <input id="maintenanceEnabled" type="checkbox">
+                <span></span>
+              </label>
+            </div>
+            <label class="field">
+              <span>Причина</span>
+              <select id="maintenanceReason"></select>
+            </label>
+            <label class="field">
+              <span>Сообщение на сайте</span>
+              <textarea id="maintenanceMessageInput" maxlength="180"></textarea>
+            </label>
+            <button class="btn primary wide" id="maintenanceSaveButton" type="submit">Сохранить</button>
+            <p class="form-message" id="maintenanceStatus" role="status"></p>
+          </form>
+
+          <form class="admin-card control-card" id="userForm">
+            <div class="card-title">
+              <div>
+                <p class="eyebrow">Игроки</p>
+                <h2>Добавить пользователя</h2>
+              </div>
+            </div>
+            <label class="field">
+              <span>Ник Minecraft</span>
+              <input id="userPlayer" maxlength="16" pattern="[A-Za-z0-9_]{3,16}" placeholder="Steve_01" required>
+            </label>
+            <label class="field">
+              <span>Ранг</span>
+              <select id="userProduct" required></select>
+            </label>
+            <label class="field">
+              <span>Комментарий</span>
+              <input id="userNote" maxlength="180" placeholder="Например: выдать за конкурс">
+            </label>
+            <label class="checkline">
+              <input id="grantNow" type="checkbox">
+              <span>Сразу отправить команду выдачи через RCON</span>
+            </label>
+            <button class="btn primary wide" id="userSaveButton" type="submit">Добавить</button>
+            <p class="form-message" id="userStatus" role="status"></p>
+          </form>
+
+          <section class="admin-card control-card command-card">
+            <div class="card-title">
+              <div>
+                <p class="eyebrow">Выдача</p>
+                <h2>Команды рангов</h2>
+              </div>
+            </div>
+            <div class="commands" id="commands"></div>
+          </section>
+
+          <section class="admin-card control-card alert-card">
+            <div class="card-title">
+              <div>
+                <p class="eyebrow">Бот</p>
+                <h2>Пинг администрации</h2>
+              </div>
+            </div>
+            <div class="alert-status" id="alertStatus"></div>
+            <button class="btn primary wide" id="alertTestButton" type="button">Проверить бота</button>
+            <p class="form-message" id="alertMessage" role="status"></p>
+          </section>
+        </section>
+
+        <section class="table-panel">
+          <div class="card-title">
+            <div>
+              <p class="eyebrow">Пользователи</p>
+              <h2>Игроки в базе</h2>
+            </div>
+          </div>
+          <div class="users-list" id="usersList"></div>
+        </section>
+
+        <section class="table-panel">
+          <div class="card-title">
+            <div>
+              <p class="eyebrow">Логи</p>
+              <h2>Покупки</h2>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Время</th>
+                  <th>Игрок</th>
+                  <th>Донат</th>
+                  <th>Сумма</th>
+                  <th>Оплата</th>
+                  <th>Выдача</th>
+                  <th></th>
+                </tr>
+              </thead>
+              <tbody id="ordersTable"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="table-panel">
+          <div class="card-title">
+            <div>
+              <p class="eyebrow">Аудит</p>
+              <h2>События</h2>
+            </div>
+          </div>
+          <div class="audit-list" id="auditList"></div>
+        </section>
+      </section>
+    </main>
+  </body>
+</html>
